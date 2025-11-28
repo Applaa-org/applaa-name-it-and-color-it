@@ -11,6 +11,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import Index from "./pages/Index";
+import { Layout } from './components/Layout';
 
 const queryClient = new QueryClient();
 
@@ -21,7 +22,7 @@ const rootRoute = createRootRoute({
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <Outlet />
+        <Layout />
       </TooltipProvider>
     </QueryClientProvider>
   ),
@@ -54,4 +55,3 @@ declare module '@tanstack/react-router' {
 const App = () => <RouterProvider router={router} />
 
 export default App;
-
