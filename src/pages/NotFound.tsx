@@ -1,8 +1,9 @@
-import { useLocation } from "react-router-dom";
+import { useRouter } from "@tanstack/react-router";
 import { useEffect } from "react";
 
 const NotFound = () => {
-  const location = useLocation();
+  const router = useRouter();
+  const location = router.state.location;
 
   useEffect(() => {
     console.error(
