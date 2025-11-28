@@ -1,4 +1,5 @@
 import React, { useRef, useEffect, useState } from 'react';
+import { showError } from '@/utils/toast';
 
 interface DrawingCanvasProps {
   imageUrl: string;
@@ -21,11 +22,19 @@ export const DrawingCanvas: React.FC<DrawingCanvasProps> = ({ imageUrl, brushCol
     const image = new Image();
     image.crossOrigin = "anonymous";
     image.src = imageUrl;
+    
     image.onload = () => {
+      if (!canvasRef.current) return;
       canvas.width = image.width;
       canvas.height = image.height;
       context.drawImage(image, 0, 0);
     };
+
+    image.onerror = () => {
+      showError("Oops! The sketch image could not be loaded. Please try another one.");
+      console.error(`Failed to load image from: ${imageUrl}`);
+    };
+
   }, [imageUrl]);
 
   const startDrawing = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
