@@ -95,7 +95,7 @@ export const DrawingCanvas: React.FC<DrawingCanvasProps> = ({ imageUrl, brushCol
       onTouchMove={draw}
       onTouchEnd={stopDrawing}
       className="rounded-lg shadow-lg border-4 border-gray-200 touch-none bg-white"
-      style={{ maxWidth: '100%', height: 'auto', aspectRatio: '1 / 1' }}
+      style={{ maxWidth: '100%', height: 'auto' }}
     />
   );
 };

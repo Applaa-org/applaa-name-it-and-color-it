@@ -1,12 +1,17 @@
 export const sketches: Record<string, string> = {
-  cat: 'https://i.ibb.co/bQ5p05H/cat.png',
-  dinosaur: 'https://i.ibb.co/yVf1Vf3/dinosaur.png',
-  lion: 'https://i.ibb.co/yYxV3M3/lion.png',
+  // Animals
   unicorn: 'https://i.ibb.co/Wv9wL7N/unicorn.png',
-  dog: 'https://i.ibb.co/8xMvQ7M/dog.png',
-  dragon: 'https://i.ibb.co/G03yC9G/dragon.png',
-  butterfly: 'https://i.ibb.co/z5yFzYg/butterfly.png',
-  car: 'https://i.ibb.co/hY9dSbz/car.png',
-  princess: 'https://i.ibb.co/z7yN3Yg/princess.png',
-  robot: 'https://i.ibb.co/yQzZzYg/robot.png',
+  lion: 'https://i.ibb.co/d267KxN/lion-coloring.png',
+  fox: 'https://i.ibb.co/yQfVpXb/fox-coloring.png',
+  bear: 'https://i.ibb.co/Jq4B1zD/bear-coloring.png',
+  
+  // Landscapes
+  mountains: 'https://i.ibb.co/G5s7Y0g/mountains-coloring.png',
+  forest: 'https://i.ibb.co/yFz3w7t/forest-coloring.png',
+  beach: 'https://i.ibb.co/L9nZJ7b/beach-coloring.png',
+
+  // Other Fun Sketches
+  castle: 'https://i.ibb.co/Gv7fMhK/castle-coloring.png',
+  rocket: 'https://i.ibb.co/yVj0kGj/rocket-coloring.png',
+  mermaid: 'https://i.ibb.co/zntTR5M/mermaid-coloring.png',
 };

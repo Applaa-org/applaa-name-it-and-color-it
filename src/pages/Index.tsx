@@ -11,7 +11,7 @@ import { Wand2 } from 'lucide-react';
 
 const Index = () => {
   const [prompt, setPrompt] = useState('');
-  const [imageUrl, setImageUrl] = useState(sketches.cat);
+  const [imageUrl, setImageUrl] = useState(sketches.unicorn);
   const [brushColor, setBrushColor] = useState('#000000');
   const [brushSize, setBrushSize] = useState(5);
   const [key, setKey] = useState(Date.now()); // Used to force re-render of canvas
@@ -47,7 +47,7 @@ const Index = () => {
               <div className="flex gap-2">
                 <Input
                   id="prompt-input"
-                  placeholder="e.g., cat, dinosaur, unicorn"
+                  placeholder="e.g., lion, mountains, castle"
                   value={prompt}
                   onChange={(e) => setPrompt(e.target.value)}
                   onKeyPress={(e) => e.key === 'Enter' && handleGenerate()}
